@@ -1,0 +1,12 @@
+# pinned to the versions used to produce results/live (tested with Python 3.13)
+pettingzoo==1.28.0
+mpe2==1.2.0
+gymnasium==1.4.0
+dspy==3.5.0
+numpy==2.5.5
+pygame==2.6.1
+imageio==2.38.2
+matplotlib==3.11.2
+pandas==3.1.2
+tabulate==0.10.0
+python-dotenv==1.2.4

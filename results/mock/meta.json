@@ -1,0 +1,19 @@
+{
+ "llm_mode": "mock",
+ "llm_model": "openai/gpt-4o-mini",
+ "seeds": 5,
+ "variants": [
+  "variant_a",
+  "variant_b"
+ ],
+ "controllers": [
+  "handcoded",
+  "naive_llm",
+  "method",
+  "abl_fixed_interval",
+  "abl_flat_text",
+  "abl_raw_waypoints",
+  "abl_no_verifier"
+ ],
+ "wall_seconds": 14.6
+}

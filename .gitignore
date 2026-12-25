@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json
+results/gifs/
+results/scratch/
+results/**/gifs/
+results/scratch/
+cache/llm/ollama_chat_*/
+results/live_check/
+results/*.log

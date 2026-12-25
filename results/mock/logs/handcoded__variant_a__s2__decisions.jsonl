@@ -1,0 +1,6 @@
+{"step": 0, "trigger": "rule", "output": "fixed U_SWEEP c=(0.24,0.29)"}
+{"step": 18, "trigger": "rule", "output": "fixed U_SWEEP c=(0.04,0.14)"}
+{"step": 93, "trigger": "rule", "output": "fixed U_SWEEP c=(0.25,-0.17)"}
+{"step": 168, "trigger": "rule", "output": "fixed U_SWEEP c=(0.35,-0.48)"}
+{"step": 243, "trigger": "rule", "output": "fixed U_SWEEP c=(0.43,-0.81)"}
+{"step": 318, "trigger": "rule", "output": "fixed U_SWEEP c=(0.53,-1.01)"}
